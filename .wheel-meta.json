@@ -1,0 +1,22 @@
+{
+  "wheel_id": 994,
+  "structure": "umbrella",
+  "slug": "newcastlehomeloanbroker-com-151",
+  "project": "mortgage-broker-newcastle-local-options-compared-8b32c5e27ec44a",
+  "parent_t1_ref": "newcastlehomeloanbroker.com-009",
+  "node_role": "buffer",
+  "money_target": "newcastlehomeloanbroker.com.au",
+  "primary_kw": "mortgage broker newcastle local options compared",
+  "intended_url": "https://sitesau.github.io/newcastlehomeloanbroker-com-151/",
+  "tier": "T2",
+  "writeback_nonce": "c1f21fcc9e13f32d",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/mortgage-broker-newcastle/",
+      "anchor": "https://cloudsites-hub.pages.dev/sites-01/mortgage-broker-newcastle/",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
